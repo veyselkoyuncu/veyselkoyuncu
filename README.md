@@ -1,6 +1,6 @@
 # 💫 About Me:
 
-🚀 **Senior-oriented Frontend Developer | [cite_start]Information Systems Engineer** <br>
+🚀 **Senior-oriented Frontend Developer | Information Systems Engineer** <br>
 I have **5+ years of experience** specializing in the **React & Next.js ecosystem** I focus on architecting scalable web applications, developing dynamic page builders, and implementing robust permission systems.With a background in **Unity/C#**, I bring a strong logic-driven approach to frontend engineering.<br>
 
 🔭 **I’m currently working on:** Architecting & Modularized LMS Platforms at **Nohut Akademi**.<br>

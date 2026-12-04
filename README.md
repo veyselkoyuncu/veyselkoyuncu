@@ -94,7 +94,7 @@ Highlights: modular LMS architecture with RBAC via Next.js 15 middleware, a prin
 ## 📊 GitHub Stats
 
 <p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=veyselkoyuncu&theme=dark&hide_border=true&include_all_commits=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=veyselkoyuncu&theme=dark&hide_border=true&layout=compact" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=veyselkoyuncu&theme=github_dark" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=veyselkoyuncu&theme=github_dark" />
 </p>
 <img src="https://streak-stats.demolab.com/?user=veyselkoyuncu&theme=dark&hide_border=true" />
